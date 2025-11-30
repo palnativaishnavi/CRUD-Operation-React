@@ -1,0 +1,134 @@
+/* Container */
+.crud-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Arial", sans-serif;
+}
+
+/* Titles */
+.crud-title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.crud-subtitle {
+  margin-bottom: 15px;
+  color: #222;
+  font-weight: 600;
+}
+
+/* Card Box */
+.crud-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+/* Inputs */
+.crud-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+/* Buttons */
+.crud-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  transition: 0.2s ease-in-out;
+}
+
+.add-btn {
+  background: #4caf50;
+  color: white;
+}
+
+.add-btn:hover {
+  background: #43a047;
+}
+
+.update-btn {
+  background: #2196f3;
+  color: white;
+}
+
+.update-btn:hover {
+  background: #1e88e5;
+}
+
+/* User List */
+.list-title {
+  margin-bottom: 10px;
+  color: #333;
+  font-weight: 600;
+}
+
+.users-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* User Card */
+.user-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.user-name {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+  color: #333;
+}
+
+.user-email {
+  margin: 4px 0 0;
+  color: #777;
+}
+
+/* Edit & Delete Buttons */
+.edit-btn,
+.delete-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  margin-left: 8px;
+  transition: 0.2s;
+}
+
+.edit-btn {
+  background: #2196f3;
+}
+
+.edit-btn:hover {
+  background: #1e88e5;
+}
+
+.delete-btn {
+  background: #f44336;
+}
+
+.delete-btn:hover {
+  background: #e53935;
+}
